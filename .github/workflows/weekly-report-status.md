@@ -22,6 +22,7 @@ safe-outputs:
     title-prefix: "[weekly-report] "
     max: 1
 strict: true
+model-routing: false
 ---
 
 # Weekly Report Status
