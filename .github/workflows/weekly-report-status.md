@@ -22,7 +22,7 @@ safe-outputs:
     title-prefix: "[weekly-report] "
     max: 1
 strict: true
-model-routing: false
+model: gpt-6-luna
 ---
 
 # Weekly Report Status
